@@ -1,3 +1,5 @@
+> **Moved.** This guard is now `operand` in [appsec-gates](https://github.com/Unskilled0ne/appsec-gates), alongside the other application-security guards and an AST scanner. This repository is archived.
+
 # operand
 
 **User input kept as an operand with `--`, not parsed as an option — argument injection proven blocked both ways in CI.**
